@@ -1,0 +1,32 @@
+rank,organization,third_party_apps,trackerdb_organization,trackerdb_patterns
+1,Google,133,google,"google_tag (advertising): googletagmanager.com; google_analytics (site_analytics): google-analytics.com; google (advertising): google.com; doubleclick (advertising): 2mdn.net, adtrafficquality.google, doubleclick.net; google_signals (advertising): analytics.google.com; google_syndication (advertising): googlesyndication.com"
+2,ipinfo.io,41,ipinfo.io,ipinfo (site_analytics): ipinfo.io
+3,Yandex,30,yandex,yandex_metrika (site_analytics): mc.yandex.ru; yandex (advertising): yandex.net
+4,Meta,8,facebook,"facebook (advertising): facebook.com, facebook.net"
+5,Twilio,8,twilio,"segment (site_analytics): segment.com, segment.io"
+6,Kloudend,7,kloudend,ipapi (site_analytics): ipapi.co
+7,Oracle,7,oracle,moat (advertising): moatads.com
+8,Mediascope,6,mediascope,mediascope (site_analytics): tns-counter.ru
+9,Brightcove,5,brightcove,brightcove (site_analytics): metrics.brightcove.com
+10,Mixpanel,5,mixpanel,"mixpanel (site_analytics): mixpanel.com, mxpnl.com"
+11,Branch Metrics,4,branch_metrics_inc,branch_metrics (advertising): branch.io
+12,New Relic,3,new_relic,new_relic (site_analytics): newrelic.com
+13,Amplitude,2,amplitude,amplitude (site_analytics): amplitude.com
+14,FlowPlayer,2,flowplayer,flowplayer (advertising): flowplayer.org
+15,Matomo,2,matomo,matomo (site_analytics): matomo.cloud
+16,PostHog,2,posthog,posthog (site_analytics): posthog.com
+17,Tealium,2,tealium,tealium (site_analytics): tiqcdn.com
+18,YuMe,2,yume,"yume,_inc. (advertising): yumenetworks.com"
+19,Microsoft,1,microsoft,microsoft_clarity (site_analytics): clarity.ms
+20,Adobe,1,adobe,adobe_experience_cloud (site_analytics): adoberesources.net
+21,AppsFlyer,1,appsflyer,appsflyer (site_analytics): appsflyer.com
+22,Baidu,1,baidu,iqiyi (advertising): iqiyi.com
+23,ByteDance Inc,1,bytedance_inc,tiktok_analytics (site_analytics): analytics.tiktok.com
+24,Comcast,1,comcast,freewheel (advertising): fwmrm.net
+25,Distroscale,1,distroscale,distroscale (site_analytics): jsrdn.com
+26,Localytics,1,localytics,localytics (site_analytics): web.localytics.com
+27,MarkMonitor,1,markmonitor,markmonitor (advertising): mmstat.com
+28,Megafon,1,megafon,mail.ru_banner (advertising): ad.mail.ru
+29,Permutive,1,permutive,permutive (advertising): permutive.app
+30,Piano Software,1,piano,piano (site_analytics): xiti.com
+31,SmartBear,1,bugsnag,bugsnag (site_analytics): d2wy8f7a9ursnm.cloudfront.net

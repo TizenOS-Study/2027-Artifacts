@@ -1,0 +1,522 @@
+[
+  {
+    "sender": "ACR service",
+    "recipient": "Samsung",
+    "host": "log-ingestion-ap2.samsungacr.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "FocusedAppId",
+        "type": "Activity and viewing information",
+        "value": "V8GyGM66Jz.FantasyTD"
+      }
+    ]
+  },
+  {
+    "sender": "Bixby",
+    "recipient": "Samsung",
+    "host": "prd-apne2-ucs.aibixby.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "contexts[].context.deviceState.foregroundApps[].label",
+        "type": "Activity and viewing information",
+        "value": "Berliner Philharmoniker"
+      },
+      {
+        "field": "contexts[].context.deviceState.foregroundApps[].packageId",
+        "type": "Activity and viewing information",
+        "value": "gz3DMB1OMy.DCHTVlive"
+      },
+      {
+        "field": "x-ucs-uid",
+        "type": "Account information",
+        "value": "ihn9zkvtdp"
+      },
+      {
+        "field": "contexts[].context.smartThingsDeviceId",
+        "type": "Device-unique ID",
+        "value": "ff3887ce-9bbb-56c2-fe9b-5c2c8b4f0067"
+      }
+    ]
+  },
+  {
+    "sender": "Techno Media Player",
+    "recipient": "tvms.io",
+    "host": "reporting.tvms.io",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "report.customer.device.uuid",
+        "type": "Device-unique ID",
+        "value": "zz0vG4hl1S4E3o7u9ZCjxlv6bEA="
+      }
+    ]
+  },
+  {
+    "sender": "WindowSight",
+    "recipient": "windowsight.com",
+    "host": "api.windowsight.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "device-id",
+        "type": "App-generated ID",
+        "value": "9313665c-2cb1-4d32-9aaf-ae6a01819749"
+      }
+    ]
+  },
+  {
+    "sender": "Doodle Jump",
+    "recipient": "Google",
+    "host": "www.google-analytics.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "cid",
+        "type": "App-generated ID",
+        "value": "f1c2f774-7df4-4c1b-9642-11d15c0cf316"
+      }
+    ]
+  },
+  {
+    "sender": "Doodle Jump",
+    "recipient": "Bidmatic",
+    "host": "ghb.bidmatic.io",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "ifa",
+        "type": "App-generated ID",
+        "value": "f1c2f774-7df4-4c1b-9642-11d15c0cf316"
+      },
+      {
+        "field": "ifa_type",
+        "type": "",
+        "value": "tifa"
+      }
+    ]
+  },
+  {
+    "sender": "Tmwpix",
+    "recipient": "TMW Telecom",
+    "host": "api.tmwpix.com",
+    "encrypted": false,
+    "data": [
+      {
+        "field": "device_id",
+        "type": "Device ID without a dedicated reset control",
+        "value": "GP4LSY74WKPTJ"
+      },
+      {
+        "field": "device_name",
+        "type": "Device attributes",
+        "value": "Samsung QA32LS03CBWXXY (Tizen 9.0)"
+      }
+    ]
+  },
+  {
+    "sender": "Ei Fiber TV",
+    "recipient": "EiTV Entret. e Interatividade para TV Digital",
+    "host": "smarttv.aws.eitvcloud.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "hardware_id",
+        "type": "Device-unique ID",
+        "value": "zz0vG4hl1S4E3o7u9ZCjxlv6bEA="
+      }
+    ]
+  },
+  {
+    "sender": "Ei Fiber TV",
+    "recipient": "Google",
+    "host": "analytics.google.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "en",
+        "type": "Activity and viewing information",
+        "value": "page_view"
+      },
+      {
+        "field": "dl",
+        "type": "Device-unique ID",
+        "value": "https://smarttv.aws.eitvcloud.com/v2/index_tizen.html?instance=eifiberplay&device_infos=true&code_mapping=C2YY&device_type=samsungtv&app_version=3.0.0&hardware_id=zz0vG4hl1S4E3o7u9ZCjxlv6bEA=&operational_system=Tizen&serial_number=&device_model=Samsung-QA32LS03CBWXXY&operational_system_version=9.0&model_year="
+      }
+    ]
+  },
+  {
+    "sender": "Fantasy TD",
+    "recipient": "Google",
+    "host": "www.google-analytics.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "client_id",
+        "type": "App-generated ID",
+        "value": "5523814897.5241148088"
+      },
+      {
+        "field": "events[].name",
+        "type": "Activity and viewing information",
+        "value": "screen_view"
+      },
+      {
+        "field": "events[].name",
+        "type": "Activity and viewing information",
+        "value": "resource_sink"
+      },
+      {
+        "field": "events[].name",
+        "type": "Activity and viewing information",
+        "value": "level_start"
+      },
+      {
+        "field": "events[].name",
+        "type": "Activity and viewing information",
+        "value": "skill_pick"
+      }
+    ]
+  },
+  {
+    "sender": "The 1916 Company Studios",
+    "recipient": "Vimeo, LLC",
+    "host": "collector.vhx.tv",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "name",
+        "type": "Activity and viewing information",
+        "value": "firstplay"
+      },
+      {
+        "field": "device_id",
+        "type": "Device ID without a dedicated reset control",
+        "value": "GP4LSY74WKPTJ"
+      },
+      {
+        "field": "user_id",
+        "type": "Account information",
+        "value": "34470916"
+      },
+      {
+        "field": "video_id",
+        "type": "",
+        "value": "4201476"
+      }
+    ]
+  },
+  {
+    "sender": "Space Screensaver",
+    "recipient": "Bright Data Ltd.",
+    "host": "clientsdk.bright-sdk.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "x-uuid",
+        "type": "App-generated ID",
+        "value": "sdk-tizen-e7fcf88ee3fcd9920d729364b30dff4f"
+      }
+    ]
+  },
+  {
+    "sender": "Disney+",
+    "recipient": "The Walt Disney Company",
+    "host": "disney.api.edge.bamgrid.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "events[].data.mediaTitle",
+        "type": "Activity and viewing information",
+        "value": "Elf - movie - mediaId:e2ac4264-d433-4b81-94dd-49d50fbfae00"
+      },
+      {
+        "field": "events[].data.contentKeys.mediaId",
+        "type": "Activity and viewing information",
+        "value": "e2ac4264-d433-4b81-94dd-49d50fbfae00"
+      },
+      {
+        "field": "events[].data.playheadPosition",
+        "type": "Activity and viewing information",
+        "value": "620"
+      }
+    ]
+  },
+  {
+    "sender": "ACR service",
+    "recipient": "Samsung",
+    "host": "acr-au-prd.samsungcloud.tv",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "search.am.psid",
+        "type": "Resettable advertising ID",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      }
+    ]
+  },
+  {
+    "sender": "ACR service",
+    "recipient": "Samsung",
+    "host": "log-ingestion-ap2.samsungacr.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "ContentId",
+        "type": "Activity and viewing information",
+        "value": "2304565"
+      },
+      {
+        "field": "MediaTime",
+        "type": "Activity and viewing information",
+        "value": "752733"
+      },
+      {
+        "field": "psid",
+        "type": "Resettable advertising ID",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "usertoken",
+        "type": "Account information",
+        "value": "02b2f3b2+578692355012+CPRG8YpyyKjeSQAc6vdJB6FuY2Ys16H4jfVaffT7AaNjt4fsBZVz=SSOAT"
+      }
+    ]
+  },
+  {
+    "sender": "Freeview autostart page",
+    "recipient": "OZTAM PTY LIMITED",
+    "host": "hbbtv.oztam.com.au",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "deviceId",
+        "type": "App-generated ID",
+        "value": "5844ab38-22ae-4b6b-92dd-686b98572461"
+      },
+      {
+        "field": "dvbTriplet",
+        "type": "Activity and viewing information",
+        "value": "0x1013:0x0503:0x0530"
+      }
+    ]
+  },
+  {
+    "sender": "7plus HbbTV player",
+    "recipient": "OZTAM PTY LIMITED",
+    "host": "hbbtv.oztam.com.au",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "deviceId",
+        "type": "App-generated ID",
+        "value": "7879fcb4-06f3-48dd-bfa0-5773f9137f0f"
+      }
+    ]
+  },
+  {
+    "sender": "7plus HbbTV player",
+    "recipient": "Seven Network Operations Limited",
+    "host": "snowplow.swm.digital",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "data[].se_ca",
+        "type": "Activity and viewing information",
+        "value": "player"
+      },
+      {
+        "field": "data[].se_ac",
+        "type": "Activity and viewing information",
+        "value": "player.progress.vod"
+      }
+    ]
+  },
+  {
+    "sender": "7plus HbbTV player",
+    "recipient": "Seven Network Operations Limited",
+    "host": "snowplow.swm.digital",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "data[].se_ca",
+        "type": "Activity and viewing information",
+        "value": "player"
+      },
+      {
+        "field": "data[].se_ac",
+        "type": "Activity and viewing information",
+        "value": "player.adbegin.vod"
+      }
+    ]
+  },
+  {
+    "sender": "bms-service",
+    "recipient": "Amagi Media Labs Private Limited",
+    "host": "cdn-ue1-prod.tsv2.amagi.tv",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "ads.did",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "Samsung Ads",
+    "recipient": "Kochava",
+    "host": "samsungads.adsmeasurement.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "device_id",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "ABC iview",
+    "recipient": "OZTAM PTY LIMITED",
+    "host": "deliver.oztam.com.au",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "properties.deviceId",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "Doodle Jump",
+    "recipient": "Seedtag Advertising",
+    "host": "ioms.bfmio.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "idfa",
+        "type": "App-generated ID",
+        "value": "f1c2f774-7df4-4c1b-9642-11d15c0cf316"
+      },
+      {
+        "field": "io.ifaid",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "Football Cup Trivia",
+    "recipient": "Seedtag Advertising",
+    "host": "ioms.bfmio.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "idfa",
+        "type": "App-generated ID",
+        "value": "3774dc72-6d42-342c-8585-73d497cdf4f7"
+      },
+      {
+        "field": "io.ifaid",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "Tubi",
+    "recipient": "Fox Corporation",
+    "host": "analytics-ingestion.production-public.tubi.io",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "device.advertiser_id",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      },
+      {
+        "field": "event.play_progress.video_id",
+        "type": "Activity and viewing information",
+        "value": "200312865"
+      },
+      {
+        "field": "event.play_progress.position",
+        "type": "Activity and viewing information",
+        "value": "10217"
+      }
+    ]
+  },
+  {
+    "sender": "Spotify",
+    "recipient": "Spotify",
+    "host": "spclient.wg.spotify.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "events[].fragments.message.advertising_identifier",
+        "type": "Resettable advertising ID",
+        "value": "1f9439f6-e0c5-100e-e6d0-3c16accae650"
+      }
+    ]
+  },
+  {
+    "sender": "Spotify",
+    "recipient": "Spotify",
+    "host": "api-partner.spotify.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "variables",
+        "type": "Device-unique ID",
+        "value": "{\"input\":{\"localDeviceId\":\"468fcbb32ed25d330bd2abf65f08c4e0e3b56706\"}}"
+      }
+    ]
+  },
+  {
+    "sender": "eSee TV",
+    "recipient": "A.R.E.S.",
+    "host": "esee.iptvportal.ru",
+    "encrypted": false,
+    "data": [
+      {
+        "field": "params.macaddr",
+        "type": "Device ID without a dedicated reset control",
+        "value": "38:8c:ef:c8:76:29"
+      }
+    ]
+  },
+  {
+    "sender": "eSee TV",
+    "recipient": "A.R.E.S.",
+    "host": "esee.iptvportal.ru",
+    "encrypted": false,
+    "data": [
+      {
+        "field": "params.media_id",
+        "type": "Activity and viewing information",
+        "value": "2892183"
+      }
+    ]
+  },
+  {
+    "sender": "Art Mode",
+    "recipient": "Samsung",
+    "host": "osb-ussvc-v2.samsungqbe.com",
+    "encrypted": true,
+    "data": [
+      {
+        "field": "uid",
+        "type": "Account information",
+        "value": "578692355012"
+      },
+      {
+        "field": "guid",
+        "type": "Account information",
+        "value": "ihn9zkvtdp"
+      }
+    ]
+  }
+]

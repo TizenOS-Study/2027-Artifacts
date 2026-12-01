@@ -1,0 +1,11 @@
+{
+  "product": "32-inch Smart Monitor M7",
+  "model": "LS32BM700UEXXY",
+  "platform": "22_NIKEL_SMT",
+  "resolution": "3840x2160",
+  "country": "AU",
+  "os": "Tizen 6.5.0",
+  "build": "T-NKLBWWC-REL-202602250228",
+  "kernel": "5.4.77",
+  "architecture": "armv7l"
+}

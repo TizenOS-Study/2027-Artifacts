@@ -1,0 +1,131 @@
+sink,key,arguments,kind
+$http,,all,network
+$http.*,,all,network
+new Audio,,0,network
+CleartextStorage::Sink,,,storage
+ClientRequest.getADataNode(),,,network
+ClientRequest.getHost(),,,network
+ClientRequest.getUrl(),,,network
+navigator.clipboard.writeText,,0,ipc
+navigator.clipboard.write,,0,ipc
+a function defined in another file,,all,cross_file_argument
+document.cookie,,value,storage
+element.action,,value,network
+element.data,,value,network
+element.href,,value,network
+element.poster,,value,network
+element.src,,value,network
+element.srcset,,value,network
+new EventSource,,0,network
+fetch,,1,network
+fetch,,1.headers,network
+DomBasedXss::Sink,,,html_write
+DomBasedXss::Sink,markup with a URL attribute,,network
+ClientSideUrlRedirect::ImportScriptsSink,,,network
+ClientSideUrlRedirect::WebWorkerScriptUrlSink,,,network
+*.objectStore().put,,0,storage
+*.objectStore().add,,0,storage
+$.ajax,,0.headers,network
+$.ajax,,1.headers,network
+tizen.application.launchAppControl,,0,ipc
+LoggerCall.getAMessageComponent(),,,log
+tizen.messageport.requestRemoteMessagePort().sendMessage,,0,ipc
+tizen.messageport.requestTrustedRemoteMessagePort().sendMessage,,0,ipc
+ClientSideUrlRedirect::LocationSink,,,network
+PersistentWriteAccess.getValue(),,,storage
+console.dirxml,,all,log
+*.createWriter callback Parameter[0].write,,all,storage
+new FileTransfer().download,,all,network
+new FileTransfer().upload,,all,network
+tizen.account.add,,all,storage
+tizen.account.setExtendedData,,all,storage
+tizen.account.update,,all,storage
+tizen.alarm.add,,all,ipc
+tizen.application.broadcastEvent,,all,ipc
+tizen.application.broadcastTrustedEvent,,all,ipc
+tizen.application.replyResult,,all,ipc
+tizen.bluetooth.notifyAboutValueChange,,all,network
+tizen.bluetooth.registerRFCOMMServiceByUUID,,all,network
+tizen.bluetooth.registerService,,all,network
+tizen.bluetooth.setName,,all,network
+tizen.bluetooth.startAdvertise,,all,network
+tizen.bluetooth.writeData,,all,network
+tizen.bluetooth.writeValue,,all,network
+tizen.content.createPlaylist,,all,storage
+tizen.content.name,,value,storage
+tizen.content.update,,all,storage
+tizen.content.updateBatch,,all,storage
+tizen.datacontrol.addValue,,all,ipc
+tizen.datacontrol.insert,,all,ipc
+tizen.datacontrol.update,,all,ipc
+tizen.datacontrol.updateValue,,all,ipc
+tizen.download.start,,all,network
+tizen.exif.saveExifInfo,,all,storage
+tizen.filesystem.writeBlob,,all,storage
+tizen.filesystem.writeBlobNonBlocking,,all,storage
+tizen.filesystem.writeData,,all,storage
+tizen.filesystem.writeDataNonBlocking,,all,storage
+tizen.filesystem.writeString,,all,storage
+tizen.filesystem.writeStringNonBlocking,,all,storage
+tizen.iotcon.createResource,,all,network
+tizen.iotcon.methodGet,,all,network
+tizen.iotcon.methodPost,,all,network
+tizen.iotcon.methodPut,,all,network
+tizen.iotcon.notify,,all,network
+tizen.iotcon.send,,all,network
+tizen.keymanager.saveData,,all,storage
+tizen.libteec.invokeCommand,,all,ipc
+tizen.libteec.openSession,,all,ipc
+tizen.mediacontroller.addItem,,all,storage
+tizen.mediacontroller.save,,all,ipc
+tizen.mediacontroller.savePlaylist,,all,storage
+tizen.mediacontroller.sendCommand,,all,ipc
+tizen.mediacontroller.sendEvent,,all,ipc
+tizen.mediacontroller.sendPlaybackItem,,all,ipc
+tizen.mediacontroller.sendSearchRequest,,all,ipc
+tizen.mediacontroller.updateIconURI,,all,ipc
+tizen.mediacontroller.updateMetadata,,all,ipc
+tizen.mediacontroller.updatePlaybackItem,,all,ipc
+tizen.voicecontrol.setCommandList,,all,ipc
+tizen.websetting.setUserAgentString,,all,network
+webapis.asfservice.search,,all,network
+webapis.avplay.open,,all,network
+webapis.avplay.restore,,all,network
+webapis.avplay.restoreAsync,,all,network
+webapis.avplay.setDrm,,all,network
+webapis.avplay.setStreamingProperty,,all,network
+webapis.avplaystore.open,,all,network
+webapis.billing.applyInvoice,,all,network
+webapis.billing.buyItem,,all,network
+webapis.billing.cancelSubscription,,all,network
+webapis.billing.getProductsList,,all,network
+webapis.billing.getServiceCountryAvailability,,all,network
+webapis.billing.getUserPurchaseList,,all,network
+webapis.billing.verifyInvoice,,all,network
+webapis.network.setDhcpOption60Field,,all,network
+webapis.network.setEAPPassphrase,,all,storage
+webapis.preview.setPreviewData,,all,ipc
+webapis.productinfo.setSystemConfig,,all,storage
+webapis.voiceinteraction.setCallback,,all,ipc
+webapis.widgetdata.write,,all,storage
+*.postMessage,,0,ipc
+new Request,,1,network
+new Request,,1.headers,network
+navigator.sendBeacon,,1,network
+navigator.sendBeacon,,0,network
+*.setAttribute,action,1,network
+*.setAttribute,data,1,network
+*.setAttribute,href,1,network
+*.setAttribute,poster,1,network
+*.setAttribute,src,1,network
+*.setAttribute,srcset,1,network
+SocketIOClient::SendNode.getASentItem(),,,network
+ClientSideUrlRedirect::AttributeUrlSink,,,network
+ClientSideUrlRedirect::AttributeWriteUrlSink,,,network
+ClientSideUrlRedirect::ReactAttributeWriteUrlSink,,,network
+WebStorageWrite,,,storage
+*.executeSql,,0..1,storage
+widget.preferences.setItem,,1,storage
+new XMLHttpRequest().open,,1,network
+new XMLHttpRequest().setRequestHeader,,1,network
+new XMLHttpRequest().send,,0,network

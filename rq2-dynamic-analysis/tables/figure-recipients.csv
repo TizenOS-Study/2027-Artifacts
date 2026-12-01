@@ -1,0 +1,103 @@
+sender,sender_group,organization,mechanism
+HEPsqFNie0,Samsung apps,Samsung,App code
+org.tizen.art-app,Samsung apps,Samsung,App code
+org.tizen.browser,Samsung apps,Samsung,App code
+tv6pbVMQFF,Samsung apps,Samsung,App code
+acm-watcher or com.samsung.tizen.smartthings-client,platform components,Samsung,Samsung system service
+acm-watcher or com.samsung.tv.bixby-context-client,platform components,Samsung,Samsung system service
+acm-watcher or com.samsung.tv.home.media,platform components,Samsung,Samsung system service
+adagent-service,platform components,Samsung,Samsung system service
+appbinary-manager,platform components,Samsung,Samsung system service
+bms-service,platform components,Samsung,Samsung system service
+com.samsung.tizen.smartthings-client,platform components,Samsung,Samsung system service
+com.samsung.tizen.smartthings-client or sh,platform components,Samsung,Samsung system service
+com.samsung.tv.acr-service-app,platform components,Samsung,Samsung system service
+com.samsung.tv.bixby-context-client,platform components,Samsung,Samsung system service
+com.samsung.tv.bixby-context-client or com.samsung.tv.csfs,platform components,Samsung,Samsung system service
+com.samsung.tv.bixby-context-client or com.samsung.tv.home.media,platform components,Samsung,Samsung system service
+com.samsung.tv.bixby-prov,platform components,Samsung,Samsung system service
+com.samsung.tv.cis-service-app,platform components,Samsung,Samsung system service
+com.samsung.tv.home.media,platform components,Samsung,Samsung system service
+data-service,platform components,Samsung,Samsung system service
+media-analytics-service,platform components,Samsung,Samsung system service
+org.tizen.ssoservice,platform components,Samsung,Samsung system service
+org.tizen.voice-app,platform components,Samsung,Samsung system service
+org.tizen.voice-client,platform components,Samsung,Samsung system service
+org.tizen.was-appsync,platform components,Samsung,Samsung system service
+sh,platform components,Samsung,Samsung system service
+3201910019449,store apps,Google,SDK
+3202007021402,store apps,Google,SDK
+3202202026483,store apps,Google,SDK
+3202402034367,store apps,Google,App code
+3202507040669,store apps,Google,SDK
+3202512042929,store apps,Google,SDK
+3202605045493,store apps,Google,SDK
+3202605045525,store apps,Google,SDK
+org.tizen.browser,Samsung apps,Google,SDK
+adagent-service,platform components,Google,Samsung system service
+Seven Network,HbbTV apps,Google,SDK
+3202411037717,store apps,Bright Data Ltd.,SDK
+3202503038976,store apps,Bright Data Ltd.,SDK
+3202507040831,store apps,Bright Data Ltd.,SDK
+3202602043977,store apps,Bright Data Ltd.,App code
+3201812017479,store apps,NicePeopleAtWork S.L.,App code
+3202108024847,store apps,NicePeopleAtWork S.L.,App code
+3202506040157,store apps,NicePeopleAtWork S.L.,App code
+3202503038976,store apps,BunnyWay,SDK
+3202507040831,store apps,BunnyWay,SDK
+3202602043977,store apps,BunnyWay,App code
+3202202026483,store apps,PLAYWORKS DIGITAL LIMITED,App code
+3202604044777,store apps,PLAYWORKS DIGITAL LIMITED,App code
+3202108024847,store apps,Mux,App code
+3202311032876,store apps,Mux,App code
+3201812017479,store apps,OZTAM PTY LIMITED,App code
+Seven Network,HbbTV apps,OZTAM PTY LIMITED,HbbTV application
+3202507040669,store apps,bambagames.com,App code
+3202512042929,store apps,bambagames.com,App code
+3202202026483,store apps,Magnite,App code
+3202604044777,store apps,Magnite,App code
+3202202026483,store apps,Seedtag Advertising,App code
+3202604044777,store apps,Seedtag Advertising,App code
+3202605045525,store apps,Amazon,App code
+acm-watcher or bms-service,platform components,Amazon,Samsung system service
+bms-service,platform components,Amazon,Samsung system service
+3202512042929,store apps,Equativ,App code
+3202605045525,store apps,Equativ,App code
+3202202026483,store apps,Integral Ad Science,App code
+adagent-service,platform components,Integral Ad Science,Samsung system service
+3202202026483,store apps,Mediaocean,App code
+3202604044777,store apps,Mediaocean,App code
+3202108024847,store apps,"Vimeo, LLC",App code
+3202506040480,store apps,"The Pinkfong Company, Inc.",App code
+3201910019449,store apps,New Relic,App code
+3202007021402,store apps,windowsight.com,App code
+Seven Network,HbbTV apps,Seven Network Operations Limited,HbbTV application
+3201812017479,store apps,Australian Broadcasting Corporation,App code
+3202311032876,store apps,Twilio,App code
+3202311032876,store apps,"The Daily Wire, LLC",App code
+3202402034367,store apps,Latin American Television LATV LLC,App code
+3202211029088,store apps,Durioo Sdn Bhd,App code
+111199000385,store apps,digitalconcerthall.com,App code
+3201910019449,store apps,DAZN Limited,App code
+3202007021402,store apps,Sentry,App code
+3202507040797,store apps,Buzzblender FZ-LLC,App code
+3201910019449,store apps,FOXTEL Management Pty Limited,App code
+3202204027034,store apps,BUSIDOL,App code
+3202202026483,store apps,Bidmatic,App code
+bms-service,platform components,Akamai Technologies,Samsung system service
+3202306031320,store apps,dcr-online.com,App code
+3202408036491,store apps,tvms.io,App code
+3202311032876,store apps,OneTrust,App code
+adagent-service,platform components,Kochava,Samsung system service
+3202301029742,store apps,A.R.E.S.,App code
+3202507040797,store apps,Mixpanel,App code
+3202605045525,store apps,zeasn.tv,App code
+bms-service,platform components,Amagi Media Labs Private Limited,Samsung system service
+adagent-service,platform components,Kantar Group [millward_brown],Samsung system service
+3202301029742,store apps,LikeNet LLC,App code
+Seven Network,HbbTV apps,Freeview Australia,HbbTV application
+adagent-service,platform components,Adform,Samsung system service
+adagent-service,platform components,Cint,Samsung system service
+adagent-service,platform components,DoubleVerify,Samsung system service
+org.tizen.browser,Samsung apps,StackAdapt,App code
+3202306031298,store apps,SmartBear,App code

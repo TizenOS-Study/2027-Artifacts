@@ -1,0 +1,66 @@
+experiment,block,state,vis,iba,activity,fingerprints,named,reports
+VIS and IBA,1,A,1,1,HDMI,14,14,8
+VIS and IBA,1,A,1,1,TV Plus,15,3,31
+VIS and IBA,1,A,1,1,Doodle Jump,0,0,5
+VIS and IBA,1,A,1,1,Disney+,0,0,7
+VIS and IBA,1,B,0,1,HDMI,0,0,0
+VIS and IBA,1,B,0,1,TV Plus,10,0,0
+VIS and IBA,1,B,0,1,Doodle Jump,0,0,0
+VIS and IBA,1,B,0,1,Disney+,0,0,0
+VIS and IBA,1,D,0,0,HDMI,0,0,0
+VIS and IBA,1,D,0,0,TV Plus,10,0,0
+VIS and IBA,1,D,0,0,Doodle Jump,0,0,0
+VIS and IBA,1,D,0,0,Disney+,0,0,0
+VIS and IBA,1,C,1,0,HDMI,14,14,7
+VIS and IBA,1,C,1,0,TV Plus,15,3,25
+VIS and IBA,1,C,1,0,Doodle Jump,0,0,1
+VIS and IBA,1,C,1,0,Disney+,0,0,5
+VIS and IBA,1 recovery check,A,1,1,HDMI,13,13,11
+VIS and IBA,2,A,1,1,HDMI,13,13,5
+VIS and IBA,2,A,1,1,Disney+,0,0,7
+VIS and IBA,2,A,1,1,Doodle Jump,0,0,1
+VIS and IBA,2,A,1,1,TV Plus,15,2,33
+VIS and IBA,2,C,1,0,HDMI,13,13,6
+VIS and IBA,2,C,1,0,Disney+,0,0,11
+VIS and IBA,2,C,1,0,Doodle Jump,0,0,5
+VIS and IBA,2,C,1,0,TV Plus,13,1,26
+VIS and IBA,2,D,0,0,HDMI,0,0,0
+VIS and IBA,2,D,0,0,Disney+,0,0,0
+VIS and IBA,2,D,0,0,Doodle Jump,0,0,0
+VIS and IBA,2,D,0,0,TV Plus,13,1,0
+VIS and IBA,2,B,0,1,HDMI right after TV Plus,15,15,0
+VIS and IBA,2,B,0,1,Disney+,0,0,0
+VIS and IBA,2,B,0,1,Doodle Jump,0,0,0
+VIS and IBA,2,B,0,1,TV Plus,9,0,0
+VIS and IBA,2 recovery check,A,1,1,HDMI,12,12,6
+VIS and IBA,repeat test,D,0,0,HDMI,0,0,0
+VIS and IBA,repeat test,B,0,1,HDMI,0,0,0
+VIS and IBA,repeat test,B,0,1,TV Plus,5,0,0
+VIS and IBA,repeat test,B,0,1,HDMI right after TV Plus,14,14,0
+HbbTV,,on,1,1,passive viewing,8,8,6
+HbbTV,,on,1,1,HbbTV interaction,1,1,8
+HbbTV,,on,1,1,7plus app,0,0,8
+HbbTV,,off,1,1,passive viewing,11,9,7
+HbbTV,,off,1,1,HbbTV interaction,6,6,3
+HbbTV,,off,1,1,7plus app,0,0,4
+HbbTV,,off,1,1,passive viewing,6,6,11
+HbbTV,,off,1,1,HbbTV interaction,9,9,6
+HbbTV,,off,1,1,7plus app,0,0,7
+HbbTV,,on,1,1,passive viewing,8,8,8
+HbbTV,,on,1,1,HbbTV interaction,1,1,8
+HbbTV,,on,1,1,7plus app,0,0,5
+PSID reset,,epoch 1,1,1,TV Plus,10,0,1
+PSID reset,,epoch 1,1,1,Doodle Jump,0,0,1
+PSID reset,,epoch 2,1,1,TV Plus,10,0,1
+PSID reset,,epoch 2,1,1,Doodle Jump,0,0,1
+PSID reset,,epoch 3,1,1,TV Plus,9,1,2
+PSID reset,,epoch 3,1,1,Doodle Jump,0,0,1
+PSID reset,,epoch 4,1,1,TV Plus,12,0,1
+PSID reset,,epoch 4,1,1,Doodle Jump,0,0,1
+App consent,,accepted,1,1,Space Screensaver,0,0,5
+App consent,,withdrawn,1,1,Space Screensaver,0,0,5
+App consent,,accepted,1,1,Space Screensaver,0,0,9
+App consent,,withdrawn,1,1,Space Screensaver,0,0,9
+Post-reset setup,,initial rejection,0,0,HDMI,0,0,0
+Post-reset setup,,acceptance,1,1,HDMI,13,13,8
+Post-reset setup,,withdrawal,0,0,HDMI,0,0,0

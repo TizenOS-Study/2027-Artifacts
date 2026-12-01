@@ -1,0 +1,40 @@
+row,row_organizations,organization,organization_label
+Ad PSID,1,Samsung,Samsung
+"TIFA, from the PSID",10,Akamai Technologies,Akamai
+"TIFA, from the PSID",10,Amagi Media Labs Private Limited,Amagi
+"TIFA, from the PSID",10,Amazon,Amazon
+"TIFA, from the PSID",10,Cint,Cint
+"TIFA, from the PSID",10,Integral Ad Science,Integral Ad Science
+"TIFA, from the PSID",10,Kochava,Kochava
+"TIFA, from the PSID",10,Magnite,Magnite
+"TIFA, from the PSID",10,OZTAM PTY LIMITED,OzTAM
+"TIFA, from the PSID",10,Samsung,Samsung
+"TIFA, from the PSID",10,Seedtag Advertising,Seedtag
+Doodle Jump id,6,Bidmatic,Bidmatic
+Doodle Jump id,6,Google,Google
+Doodle Jump id,6,Magnite,Magnite
+Doodle Jump id,6,Mediaocean,Mediaocean
+Doodle Jump id,6,PLAYWORKS DIGITAL LIMITED,PlayWorks
+Doodle Jump id,6,Seedtag Advertising,Seedtag
+Account email,5,Samsung,Samsung
+Account email,5,"The Daily Wire, LLC","The Daily Wire, LLC"
+Account email,5,"The Pinkfong Company, Inc.","The Pinkfong Company, Inc."
+Account email,5,Twilio,Twilio
+Account email,5,"Vimeo, LLC",Vimeo
+Football Cup Trivia id,4,Magnite,Magnite
+Football Cup Trivia id,4,Mediaocean,Mediaocean
+Football Cup Trivia id,4,PLAYWORKS DIGITAL LIMITED,PlayWorks
+Football Cup Trivia id,4,Seedtag Advertising,Seedtag
+App-facing DUID,4,BUSIDOL,BUSIDOL
+App-facing DUID,4,Samsung,Samsung
+App-facing DUID,4,Twilio,Twilio
+App-facing DUID,4,"Vimeo, LLC",Vimeo
+WindowSight user id,3,Google,Google
+WindowSight user id,3,Sentry,Sentry
+WindowSight user id,3,windowsight.com,WindowSight
+Daily Wire's Mux viewer id,2,Mux,Mux
+Daily Wire's Mux viewer id,2,"The Daily Wire, LLC","The Daily Wire, LLC"
+"OzTAM id, autostart page",2,Freeview Australia,Freeview
+"OzTAM id, autostart page",2,OZTAM PTY LIMITED,OzTAM
+"OzTAM id, 7plus player",2,OZTAM PTY LIMITED,OzTAM
+"OzTAM id, 7plus player",2,Seven Network Operations Limited,Seven Network

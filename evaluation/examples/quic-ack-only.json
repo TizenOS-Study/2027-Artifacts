@@ -1,0 +1,27 @@
+{
+ "app": "CalcioNapoli24Tv",
+ "store_id": "3201806016471",
+ "session": "setup",
+ "stream": "udp:118",
+ "transport": "QUIC",
+ "sni": "www.youtube.com",
+ "server": "142.251.156.4:443",
+ "records": 2,
+ "verdict": "not decrypted",
+ "packets": [
+  {
+   "frame": 4012,
+   "quic_frame_types": [
+    "0x0000000000000002"
+   ],
+   "protocols": "eth:ethertype:ip:udp:quic"
+  },
+  {
+   "frame": 4014,
+   "quic_frame_types": [
+    "0x0000000000000002"
+   ],
+   "protocols": "eth:ethertype:ip:udp:quic"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+class,label,first_party_apps,first_party_base,third_party_apps,third_party_base,third_party_library_apps,third_party_web_base
+fingerprint_input,Fingerprinting input,48,160,1272,1953,853,1889
+network_context,Network context,15,160,493,1953,239,1889
+permanent_device,"Device ID, no user reset",26,160,366,1953,79,1889
+device_unique_persistence_unknown,Device-unique ID,8,160,244,1953,110,1889
+advertising_resettable,Resettable ad ID,4,160,235,1953,55,1889
+control_state,Privacy control state,2,160,230,1953,67,1889
+account,Account,15,160,141,1953,0,1889
+drm_licence_request,DRM license request,0,160,141,1953,68,1889
+per_app,Per-app ID,3,160,52,1953,39,1889

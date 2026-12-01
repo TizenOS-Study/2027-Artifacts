@@ -1,0 +1,128 @@
+identifier,organization,parties
+Mechanic Memory WhaleADID cookie and ads.did,Amazon,third party
+Mechanic Memory WhaleADID cookie and ads.did,zeasn.tv,unknown owner
+Mechanic Memory Google Analytics client id,Amazon,third party
+Mechanic Memory Google Analytics client id,Google,third party
+Daily Wire's OneTrust ot-identifier,OneTrust,third party
+Fantasy TD's Google Analytics client id,Google,third party
+Cookie Bounce's Google Analytics client id,Google,third party
+Cookie Bounce's Google Analytics client id,bambagames.com,unknown owner
+ABC iview Snowplow domain user id,Australian Broadcasting Corporation,the app's own publisher
+Foxtel DAZN device id in Analytics events,Google,third party
+Foxtel deviceIdent cookie and Analytics client id,FOXTEL Management Pty Limited,the app's own publisher
+Foxtel deviceIdent cookie and Analytics client id,Google,third party
+Foxtel deviceIdent cookie and Analytics client id,New Relic,third party
+Mechanic Memory ad ifa sent to Smart AdServer and its ad broker,Amazon,third party
+Mechanic Memory ad ifa sent to Smart AdServer and its ad broker,Equativ,third party
+Chili Flip's Google Analytics client id,Google,third party
+Chili Flip's Google Analytics client id,bambagames.com,unknown owner
+Daily Wire's Mux viewer id,Mux,third party
+Daily Wire's Mux viewer id,"The Daily Wire, LLC",the app's own publisher
+Football Cup Trivia id,Magnite,third party
+Football Cup Trivia id,Mediaocean,third party
+Football Cup Trivia id,PLAYWORKS DIGITAL LIMITED,the app's own publisher
+Football Cup Trivia id,Seedtag Advertising,third party
+RCN Total's publisher provided ad identifier sent as ppid,Google,third party
+RCN Total's publisher provided ad identifier sent as ppid,Latin American Television LATV LLC,the app's own publisher
+ROD's NPAW Youbora deviceUUID,NicePeopleAtWork S.L.,third party
+Durioo+'s persistent device_id in guest sign in requests,Durioo Sdn Bhd,the app's own publisher
+Display Currency Rates' deviceId cookie,dcr-online.com,the app's own publisher
+ABC iview Youbora deviceUUID across two measured playback sessions,NicePeopleAtWork S.L.,third party
+UID | authorization | user_type | user_id | is_account (ABC iview),Australian Broadcasting Corporation,the app's own publisher
+properties.demo1 (ABC iview),OZTAM PTY LIMITED,third party
+Samsung account token as the device sent it on 2026-11-21,Samsung,Samsung
+Daily Wire's Segment anonymousId,"The Daily Wire, LLC",the app's own publisher
+Daily Wire's Segment anonymousId,Twilio,third party
+code (BuzzBlender),Buzzblender FZ-LLC,the app's own publisher
+Chili Flip's second Firebase installation id,Google,third party
+BuzzBlender persistent device_id sent to its service and Mixpanel,Buzzblender FZ-LLC,the app's own publisher
+BuzzBlender persistent device_id sent to its service and Mixpanel,Mixpanel,third party
+logs[].signin (Baby Shark World for Kids),"The Pinkfong Company, Inc.",the app's own publisher
+DigiTV BZ's Bugsnag device id,SmartBear,third party
+Mechanic Memory Firebase installation id,Google,third party
+Mechanic Memory second Firebase installation id,Google,third party
+membershipPlan | personId (Daily Wire),"The Daily Wire, LLC",the app's own publisher
+password (Daily Wire),"The Daily Wire, LLC",the app's own publisher
+the Digital Concert Hall's app-made id (duid and api_token of its usage events),digitalconcerthall.com,the app's own publisher
+the first name given to the Berliner Philharmoniker account,Buzzblender FZ-LLC,the app's own publisher
+the Digital Concert Hall account id (the JWT sub from the PIN login on),digitalconcerthall.com,the app's own publisher
+Doodle Jump id,Bidmatic,third party
+Doodle Jump id,Google,third party
+Doodle Jump id,Magnite,third party
+Doodle Jump id,Mediaocean,third party
+Doodle Jump id,PLAYWORKS DIGITAL LIMITED,the app's own publisher
+Doodle Jump id,Seedtag Advertising,third party
+Doodle Jump profile name typed at the set,PLAYWORKS DIGITAL LIMITED,the app's own publisher
+Doodle Jump's Play Works user id,PLAYWORKS DIGITAL LIMITED,the app's own publisher
+App-facing DUID,BUSIDOL,the app's own publisher
+App-facing DUID,Samsung,Samsung
+App-facing DUID,Twilio,third party
+App-facing DUID,"Vimeo, LLC",third party
+subscriber_id | type | id (Durioo+),Durioo Sdn Bhd,the app's own publisher
+Cookie Bounce's river-race Firebase installation id,Google,third party
+Cookie Bounce's desoline-games-tracker Firebase installation id,Google,third party
+Account email,Samsung,Samsung
+Account email,"The Daily Wire, LLC",the app's own publisher
+Account email,"The Pinkfong Company, Inc.",the app's own publisher
+Account email,Twilio,third party
+Account email,"Vimeo, LLC",third party
+Netflix ESN,"Netflix, Inc.",third party
+Chili Flip's first Firebase installation id,Google,third party
+ins[].userState | ins[].vipUser | ins[].wasSubscribed | ins[].signIn | ins[].forceSignUp (Foxtel),New Relic,third party
+signIn (Foxtel),DAZN Limited,third party
+"cid (Seven Network, Internet)",Google,third party
+Gold Tower Defence verification code,BUSIDOL,the app's own publisher
+Gold Tower Defence GICHAPO before the verification,BUSIDOL,the app's own publisher
+Gold Tower Defence GICHAPO after the verification,BUSIDOL,the app's own publisher
+RCN Total's persistent guest identity sent as uid,Google,third party
+RCN Total's persistent guest identity sent as uid,Latin American Television LATV LLC,the app's own publisher
+Hardware DUID,Samsung,Samsung
+events[].uusid (Daily Wire),Mux,third party
+"username | profileId | userType (ROD, The 1916 Company Studios)",NicePeopleAtWork S.L.,third party
+"OzTAM id, autostart page",Freeview Australia,third party
+"OzTAM id, autostart page",OZTAM PTY LIMITED,third party
+"OzTAM id, 7plus player",OZTAM PTY LIMITED,third party
+"OzTAM id, 7plus player",Seven Network Operations Limited,third party
+advertising PSID,Akamai Technologies,third party
+advertising PSID,Amagi Media Labs Private Limited,third party
+advertising PSID,Amazon,third party
+advertising PSID,Cint,third party
+advertising PSID,Integral Ad Science,third party
+advertising PSID,Kochava,third party
+advertising PSID,Magnite,third party
+advertising PSID,OZTAM PTY LIMITED,third party
+advertising PSID,Samsung,Samsung
+advertising PSID,Seedtag Advertising,third party
+the remote control's Bluetooth MAC,Samsung,Samsung
+user_status (RCN Total),Latin American Television LATV LLC,the app's own publisher
+SAccessToken header value,Samsung,Samsung
+Samsung account GUID,Samsung,Samsung
+Samsung account display name,Buzzblender FZ-LLC,the app's own publisher
+Account surname,Buzzblender FZ-LLC,the app's own publisher
+Samsung account user id,Samsung,Samsung
+Samsung account UserToken,Samsung,Samsung
+Bright Data uuid 1,Bright Data Ltd.,the app's own publisher
+Bright Data uuid 1,BunnyWay,third party
+Bright Data uuid 2,Bright Data Ltd.,the app's own publisher
+Bright Data uuid 2,BunnyWay,third party
+the Bright Data SDK's uuid of Snake's reinstall,Bright Data Ltd.,the app's own publisher
+properties.subscriptionId | properties.userId | properties.planCode (Daily Wire),Twilio,third party
+serial number,Samsung,Samsung
+"7plus HbbTV player's advertising id (Snowplow advertising_id, videoservice.swm.digital advertid, advertId, ppId and uaId)",Seven Network Operations Limited,third party
+"7plus HbbTV player's device id (Snowplow device_id, videoservice.swm.digital deviceId)",Seven Network Operations Limited,third party
+SmartThings location id,Samsung,Samsung
+Tizen ID,tvms.io,unknown owner
+session_id (The 1916 Company Studios),"Vimeo, LLC",third party
+user_id (The 1916 Company Studios),"Vimeo, LLC",third party
+Wi-Fi MAC,A.R.E.S.,third party
+Wi-Fi MAC,Bright Data Ltd.,the app's own publisher
+WindowSight device id 1,Sentry,third party
+WindowSight device id 1,windowsight.com,the app's own publisher
+WindowSight device id 2,Sentry,third party
+WindowSight device id 2,windowsight.com,the app's own publisher
+WindowSight GA id,Google,third party
+WindowSight GA id,Sentry,third party
+WindowSight GA id,windowsight.com,the app's own publisher
+WindowSight user id,Google,third party
+WindowSight user id,Sentry,third party
+WindowSight user id,windowsight.com,the app's own publisher

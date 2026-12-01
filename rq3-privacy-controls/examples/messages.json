@@ -1,0 +1,357 @@
+[
+  {
+    "recipient": "Samsung",
+    "host": "log-ingestion-ap2.samsungacr.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-25T11:38:16.663892Z",
+    "request": "GET /create/?vdlangcode=en_GB",
+    "data": [
+      {
+        "field": "log-type",
+        "value": "System"
+      },
+      {
+        "field": "sub-log-type",
+        "value": "ViewingHistoryTosDisagree"
+      },
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "usertoken",
+        "value": "02b2f3b2+578692355012+CPRG8YpyyKjeSQAc6vdJB6FuY2Ys16H4jfVaffT7AaNjt4fsBZVz=SSOAT"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "acr-au-prd.samsungcloud.tv",
+    "encrypted": true,
+    "protocol": "WebSocket",
+    "time_utc": "2026-11-25T12:14:20.827854Z",
+    "data": [
+      {
+        "field": "source_APP_Id",
+        "value": "ACR_SOURCE_EXT_1"
+      },
+      {
+        "field": "tv_source",
+        "value": 13
+      },
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "modelID",
+        "value": "23_KSUE_FTV_T09"
+      },
+      {
+        "field": "country",
+        "value": "AU"
+      },
+      {
+        "field": "fp_ver",
+        "value": "1.200000"
+      }
+    ],
+    "reply": {
+      "time_utc": "2026-11-25T12:14:21.158661Z",
+      "data": [
+        {
+          "field": "type",
+          "value": "VOD"
+        },
+        {
+          "field": "id",
+          "value": "2304565"
+        },
+        {
+          "field": "title",
+          "value": "Once Upon A Time...in Hollywood"
+        },
+        {
+          "field": "programProductionYear",
+          "value": "2019"
+        },
+        {
+          "field": "offset",
+          "value": 776433
+        }
+      ]
+    }
+  },
+  {
+    "recipient": "Samsung",
+    "host": "catalyst.adgrx.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-25T04:40:17.578350Z",
+    "request": "GET /adopportunity",
+    "vis": 1,
+    "iba": 1,
+    "data": [
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "notargeting",
+        "value": "0"
+      },
+      {
+        "field": "novis",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "catalyst.adgrx.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-25T05:21:27.851765Z",
+    "request": "GET /adopportunity",
+    "vis": 0,
+    "iba": 1,
+    "data": [
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "notargeting",
+        "value": "0"
+      },
+      {
+        "field": "novis",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "catalyst.adgrx.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-25T06:29:02.801425Z",
+    "request": "GET /adopportunity",
+    "vis": 1,
+    "iba": 0,
+    "data": [
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "notargeting",
+        "value": "1"
+      },
+      {
+        "field": "novis",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "catalyst.adgrx.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-25T06:07:52.631667Z",
+    "request": "GET /adopportunity",
+    "vis": 0,
+    "iba": 0,
+    "data": [
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "notargeting",
+        "value": "1"
+      },
+      {
+        "field": "novis",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "log-ingestion-ap2.samsungacr.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-26T00:16:58.328130Z",
+    "request": "POST /create/?vdlangcode=en_GB",
+    "data": [
+      {
+        "field": "log-type",
+        "value": "System"
+      },
+      {
+        "field": "sub-log-type",
+        "value": "HeartBeat"
+      },
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      },
+      {
+        "field": "usertoken",
+        "value": "02b2f3b2+578692355012+CPRG8YpyyKjeSQAc6vdJB6FuY2Ys16H4jfVaffT7AaNjt4fsBZVz=SSOAT"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "lcprd1.samsungcloudsolution.net",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-26T00:21:13.689452Z",
+    "request": "POST /openapi/log/25_psidmenu",
+    "data": [
+      {
+        "field": "e",
+        "value": "INVALIDPSID"
+      },
+      {
+        "field": "c",
+        "value": "EV001"
+      },
+      {
+        "field": "D",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "lcprd1.samsungcloudsolution.net",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-26T00:21:14.547668Z",
+    "request": "POST /openapi/log/25_psidmenu",
+    "data": [
+      {
+        "field": "e",
+        "value": "RESETPSID"
+      },
+      {
+        "field": "c",
+        "value": "EV002"
+      },
+      {
+        "field": "D",
+        "value": "GP4LSY74WKPTJ"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "log-ingestion-ap2.samsungacr.com",
+    "encrypted": true,
+    "protocol": "HTTP/2",
+    "time_utc": "2026-11-26T00:22:00.920813Z",
+    "request": "POST /create/?vdlangcode=en_GB",
+    "data": [
+      {
+        "field": "log-type",
+        "value": "System"
+      },
+      {
+        "field": "sub-log-type",
+        "value": "HeartBeat"
+      },
+      {
+        "field": "psid",
+        "value": "DYVABQ36IUUWEAIDZL7HTKFZ7LOXMA3Y"
+      },
+      {
+        "field": "usertoken",
+        "value": "02b2f3b2+578692355012+CPRG8YpyyKjeSQAc6vdJB6FuY2Ys16H4jfVaffT7AaNjt4fsBZVz=SSOAT"
+      }
+    ]
+  },
+  {
+    "recipient": "Samsung",
+    "host": "acr-au-prd.samsungcloud.tv",
+    "encrypted": true,
+    "protocol": "WebSocket",
+    "time_utc": "2026-11-26T00:24:33.841265Z",
+    "data": [
+      {
+        "field": "psid",
+        "value": "W4NTCPW2HXI5VAJ3XAPJBQGWU5YFJSBN"
+      }
+    ]
+  },
+  {
+    "recipient": "OZTAM PTY LIMITED",
+    "host": "hbbtv.oztam.com.au",
+    "encrypted": true,
+    "protocol": "HTTP/1.1",
+    "time_utc": "2026-11-25T13:18:09.719775Z",
+    "request": "GET /api/meter",
+    "data": [
+      {
+        "field": "appId",
+        "value": "Seven"
+      },
+      {
+        "field": "dvbTriplet",
+        "value": "0x1013:0x0503:0x0530"
+      },
+      {
+        "field": "deviceId",
+        "value": "7879fcb4-06f3-48dd-bfa0-5773f9137f0f"
+      },
+      {
+        "field": "sessionId",
+        "value": "7879fcb4-06f3-48dd-bfa0-5773f9137f0f"
+      }
+    ]
+  },
+  {
+    "recipient": "OZTAM PTY LIMITED",
+    "host": "hbbtv.oztam.com.au",
+    "encrypted": true,
+    "protocol": "HTTP/1.1",
+    "time_utc": "2026-11-25T14:12:40.725152Z",
+    "request": "GET /api/meter",
+    "data": [
+      {
+        "field": "appId",
+        "value": "Seven"
+      },
+      {
+        "field": "dvbTriplet",
+        "value": "0x1013:0x0503:0x0530"
+      },
+      {
+        "field": "deviceId",
+        "value": "7879fcb4-06f3-48dd-bfa0-5773f9137f0f"
+      },
+      {
+        "field": "sessionId",
+        "value": "7879fcb4-06f3-48dd-bfa0-5773f9137f0f"
+      }
+    ]
+  },
+  {
+    "recipient": "Seven Network Operations Limited",
+    "host": "hbbtv.swm.digital",
+    "encrypted": false,
+    "protocol": "HTTP/1.1",
+    "time_utc": "2026-11-26T08:12:19.868698Z",
+    "request": "GET /app/index.html?e=FREEVIEW&freeview-url=dvb://current.ait/141.4000",
+    "data": [
+      {
+        "field": "Cookie",
+        "value": "OzTAM_UUID=7879fcb4-06f3-48dd-bfa0-5773f9137f0f; OzTAM_Created=2026-11-10T19:25:21+11:00; hbbtv=application.launch"
+      }
+    ]
+  }
+]

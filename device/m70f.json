@@ -1,0 +1,11 @@
+{
+  "product": "32-inch Smart Monitor M7",
+  "model": "LS32FM700UEXXY",
+  "platform": "25_RSL_SMT7",
+  "resolution": "3840x2160",
+  "country": "AU",
+  "os": "Tizen 9.0.0",
+  "build": "T-RSLMFWWC-0090-REL-202609282149",
+  "kernel": "5.4.261",
+  "architecture": "armv7l"
+}
